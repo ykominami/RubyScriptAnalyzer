@@ -37,7 +37,7 @@ GEM
     parser (3.3.14.0)
       ast (~> 2.4.1)
       racc
-    power_assert (3.1.0)
+    power_assert (3.1.1)
     prism (2.3.0)
     prism (2.3.0-x86_64-linux-gnu)
     pry (0.16.0)
