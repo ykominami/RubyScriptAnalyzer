@@ -103,7 +103,7 @@ GEM
       lint_roller (~> 1.1)
       rubocop (~> 1.92)
     ruby-progressbar (1.13.0)
-    rufo (0.18.2)
+    rufo (0.18.3)
     stringio (3.2.0)
     tempfile (0.3.2)
     thor (1.5.0)
