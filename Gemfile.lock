@@ -24,7 +24,7 @@ GEM
       cucumber-messages (>= 34, < 35)
     cucumber-messages (34.2.1)
     cucumber-tag-expressions (11.0.1)
-    date (3.6.0)
+    date (3.7.1)
     debug_inspector (1.2.0)
     diff-lcs (1.6.2)
     io-console (0.9.4)
@@ -53,7 +53,7 @@ GEM
     pry-stack_explorer (0.6.3)
       binding_of_caller (>= 1.0)
       pry (~> 0.13)
-    psych (5.5.0)
+    psych (5.5.5)
       date
       stringio
     racc (1.8.1)
@@ -104,7 +104,7 @@ GEM
       rubocop (~> 1.92)
     ruby-progressbar (1.13.0)
     rufo (0.18.2)
-    stringio (3.2.0)
+    stringio (3.2.3)
     tempfile (0.3.2)
     thor (1.5.0)
     unicode-display_width (3.3.0)
@@ -125,7 +125,7 @@ DEPENDENCIES
   pry-byebug
   pry-doc
   pry-stack_explorer
-  psych (= 5.5.0)
+  psych (= 5.5.5)
   rake (>= 12.3.3)
   rb-readline
   rspec (~> 3.13)
